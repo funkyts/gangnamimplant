@@ -528,5 +528,45 @@
     "source": "/blog/흡연-임플란트/",
     "destination": "/blog/smoking-implant/",
     "permanent": true
+  },
+  {
+    "source": "/blog/category/임플란트-종류",
+    "destination": "/blog/category/implant-brands/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/임플란트-종류/",
+    "destination": "/blog/category/implant-brands/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/치료-비교",
+    "destination": "/blog/category/implant-procedure/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/치료-비교/",
+    "destination": "/blog/category/implant-procedure/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/예방-치료",
+    "destination": "/blog/category/dental-general/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/예방-치료/",
+    "destination": "/blog/category/dental-general/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/일반-치료",
+    "destination": "/blog/category/dental-general/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/category/일반-치료/",
+    "destination": "/blog/category/dental-general/",
+    "permanent": true
   }
 ]

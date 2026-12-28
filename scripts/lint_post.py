@@ -102,7 +102,7 @@ EXTERNAL_DOMAIN_WHITELIST = [
     'livedentalcenter.com', 'liveliveh.com', 'gangnamimplant.com',
     # 정부
     'mohw.go.kr', 'nhis.or.kr', 'hira.or.kr', 'mfds.go.kr',
-    'kdca.go.kr', 'data.go.kr',
+    'kdca.go.kr', 'data.go.kr', 'law.go.kr', 'korea.kr',
     # 학회/협회
     'kda.or.kr', 'kaomi.org', 'kaomfs.or.kr', 'kacd.kr', 'koreaperio.org',
     # 공공 의학 정보

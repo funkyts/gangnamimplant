@@ -89,7 +89,15 @@ export default function ContactPage() {
                     <div className="bg-primary-50 border-l-4 border-primary-600 rounded-r-lg p-5 text-gray-800 leading-relaxed space-y-3">
                         <div>
                             <p className="font-semibold mb-1">{OPERATOR.legalName}</p>
-                            <p className="text-sm">대표 전화: {OPERATOR.telephone}</p>
+                            <p className="text-sm">
+                                대표 전화:{' '}
+                                <a
+                                    href={`tel:${OPERATOR.telephone}`}
+                                    className="text-primary-600 hover:underline"
+                                >
+                                    {OPERATOR.telephone}
+                                </a>
+                            </p>
                         </div>
                         {BRANCHES.map((b) => (
                             <div key={b.slug} className="text-sm">

@@ -18,6 +18,9 @@ export const SITE = {
     defaultOgImage: '/images/og-default.png',
 };
 
+// GA4 측정 ID (속성 571780796, livedentalcenter.com 계정)
+export const GA_MEASUREMENT_ID = 'G-DDTT4XC3LB';
+
 // 라이브치과병원 (의료기관) — 운영 주체
 export const OPERATOR = {
     legalName: '라이브치과병원',
@@ -110,6 +113,10 @@ export const CATEGORY_SLUG_MAP: Record<string, string> = {
     '치과 선택 가이드': 'dental-clinic-guide',
     '심미 치료': 'cosmetic-dentistry',
     '치아 교정': 'orthodontics',
+    '임플란트 종류': 'implant-brands',
+    '치료 비교': 'implant-procedure',
+    '예방 치료': 'dental-general',
+    '일반 치료': 'dental-general',
 };
 
 export function getCategorySlug(category: string): string {
@@ -126,7 +133,7 @@ export const CATEGORY_META: Record<string, { name: string; description: string; 
     'implant-price': {
         name: '임플란트 가격',
         description: '강남 임플란트 가격과 비용 구조를 브랜드·시술 조건별로 일반적인 시세 범위로 정리합니다. 보험 적용 본인부담금부터 추가 비용까지 확인하세요.',
-        intro: '임플란트 가격은 단순 광고가만으로 비교하기 어렵습니다. 픽스처(고정체)·지대주·크라운·뼈이식·CT 촬영 등 시술 단계별 비용이 합쳐져 총비용이 결정되며, 같은 브랜드라도 의료기관·환자 상태에 따라 차이가 큽니다. 본 카테고리에서는 국산·수입 브랜드별 시세 범위, 강남 지역 평균 비용, 65세 이상 건강보험 적용 시 본인부담금, 숨겨진 추가 비용까지 정직하게 안내합니다. 평균 가격을 알아두면 견적서 비교가 훨씬 수월해집니다.',
+        intro: '임플란트 가격은 단순 광고가만으로 비교하기 어렵습니다. 픽스처(고정체)·지대주·크라운·뼈이식·CT 촬영 등 시술 단계별 비용이 합쳐져 총비용이 결정되며, 같은 브랜드라도 의료기관·환자 상태에 따라 차이가 큽니다. 본 카테고리에서는 국산·수입 브랜드별 시세 범위, 서울 치과의원 비급여 가격, 65세 이상 건강보험 적용 시 본인부담금, 숨겨진 추가 비용까지 정직하게 안내합니다. 평균 가격을 알아두면 견적서 비교가 훨씬 수월해집니다.',
     },
     'implant-procedure': {
         name: '임플란트 시술',
@@ -146,7 +153,7 @@ export const CATEGORY_META: Record<string, { name: string; description: string; 
     'implant-insurance': {
         name: '임플란트 보험',
         description: '65세 이상 건강보험 적용 기준, 본인부담금, 신청 방법, 지르코니아 크라운 보험 적용까지 정리합니다.',
-        intro: '만 65세 이상은 평생 2개까지 임플란트 건강보험을 적용받을 수 있고, 본인부담금은 평균 35~45만원 수준입니다. 다만 뼈이식은 비급여이고 부분 무치악만 적용 대상이라 사전 조건 확인이 필요합니다. 본 카테고리에서는 건강보험 적용 기준, 본인부담금, 사전 승인 절차, 지르코니아 크라운 보험 적용 변화까지 안내합니다.',
+        intro: '만 65세 이상은 평생 2개까지 임플란트 건강보험을 적용받을 수 있고, 건강보험 가입자의 본인부담은 30%입니다. 뼈이식은 비급여이며, 2027년 1월부터 완전 무치악까지 대상이 넓어질 예정입니다. 본 카테고리에서는 건강보험 적용 기준, 본인부담, 공단 등록 절차, 지르코니아 크라운 기준을 안내합니다.',
     },
     'dental-crown': {
         name: '치아 크라운',
