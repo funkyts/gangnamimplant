@@ -97,7 +97,13 @@ export default function AboutPage() {
                                 <span className="font-semibold">대표</span>: {OPERATOR.representative}
                             </p>
                             <p>
-                                <span className="font-semibold">대표 전화</span>: {OPERATOR.telephone}
+                                <span className="font-semibold">대표 전화</span>:{' '}
+                                <a
+                                    href={`tel:${OPERATOR.telephone}`}
+                                    className="text-primary-600 hover:underline"
+                                >
+                                    {OPERATOR.telephone}
+                                </a>
                             </p>
                             <p>
                                 <span className="font-semibold">사업자등록번호</span>:{' '}

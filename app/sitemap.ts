@@ -29,9 +29,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date().toISOString(),
     }));
 
-    const categories = getAllCategories();
-    const categoryHubs: MetadataRoute.Sitemap = categories.map((cat) => ({
-        url: `${SITE.url}/blog/category/${getCategorySlug(cat)}/`,
+    // 여러 카테고리가 같은 허브로 모이므로 slug 기준으로 중복 제거
+    const categorySlugs = Array.from(new Set(getAllCategories().map(getCategorySlug)));
+    const categoryHubs: MetadataRoute.Sitemap = categorySlugs.map((slug) => ({
+        url: `${SITE.url}/blog/category/${slug}/`,
         lastModified: new Date().toISOString(),
     }));
 
