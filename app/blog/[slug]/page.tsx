@@ -4,13 +4,14 @@ import remarkGfm from 'remark-gfm';
 import rehypeSlug from 'rehype-slug';
 import Image from 'next/image';
 import type { Metadata } from 'next';
-import { getPostBySlug, getAllPostSlugs, getRelatedPosts } from '@/lib/posts';
+import { getPostBySlug, getAllPostSlugs } from '@/lib/posts';
+import { getNextReads } from '@/lib/next-reads';
 import { getPostJsonLdGraph } from '@/lib/schema';
 import { SITE, REVIEWER, getCategorySlug } from '@/lib/site-config';
 import { extractHeadings } from '@/lib/toc';
 import Link from 'next/link';
 import TableOfContents from '@/components/TableOfContents';
-import PostCard from '@/components/PostCard';
+import NextReads from '@/components/NextReads';
 import MedicalReviewerBox from '@/components/MedicalReviewerBox';
 import MedicalDisclaimer from '@/components/MedicalDisclaimer';
 import ScrollSuggestion from '@/components/ScrollSuggestion';
@@ -84,7 +85,8 @@ export default function BlogPost({ params }: PageProps) {
         notFound();
     }
 
-    const relatedPosts = getRelatedPosts(params.slug, post.category, 3);
+    const nextReads = getNextReads(post);
+    const hasInlineNextReads = post.content.includes('<NextReads />');
     const jsonLd = getPostJsonLdGraph(post, params.slug);
 
     const publishedDisplay = formatDate(post.publishedAt);
@@ -176,6 +178,7 @@ export default function BlogPost({ params }: PageProps) {
                         <div className="prose prose-lg max-w-none prose-headings:scroll-mt-24 prose-a:[overflow-wrap:anywhere]">
                             <MDXRemote
                                 source={post.content}
+                                components={{ NextReads: () => <NextReads items={nextReads} /> }}
                                 options={{
                                     mdxOptions: {
                                         remarkPlugins: [remarkGfm],
@@ -184,6 +187,8 @@ export default function BlogPost({ params }: PageProps) {
                                 }}
                             />
                         </div>
+
+                        {!hasInlineNextReads && <NextReads items={nextReads} />}
 
                         <MedicalDisclaimer />
 
@@ -197,34 +202,9 @@ export default function BlogPost({ params }: PageProps) {
                         <TableOfContents headings={headings} variant="desktop" />
                     </aside>
                 </div>
-
-                {relatedPosts.length > 0 && (
-                    <section className="mt-16 pt-16 border-t border-gray-200">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-8">관련 글</h2>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                            {relatedPosts.map((relatedPost) => (
-                                <PostCard
-                                    key={relatedPost.slug}
-                                    slug={relatedPost.slug}
-                                    title={relatedPost.title}
-                                    description={relatedPost.description}
-                                    category={relatedPost.category}
-                                    publishedAt={relatedPost.publishedAt}
-                                    featuredImage={relatedPost.featuredImage}
-                                />
-                            ))}
-                        </div>
-                    </section>
-                )}
             </article>
 
-            <ScrollSuggestion
-                posts={relatedPosts.map((p) => ({
-                    slug: p.slug,
-                    title: p.title,
-                    category: p.category,
-                }))}
-            />
+            {nextReads[0] && <ScrollSuggestion slug={nextReads[0].slug} question={nextReads[0].question} />}
         </>
     );
 }
