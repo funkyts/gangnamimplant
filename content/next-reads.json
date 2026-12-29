@@ -1,0 +1,482 @@
+{
+ "tooth-nerve": [
+  {
+   "to": "dental-crown-types",
+   "q": "신경치료가 끝났는데 크라운을 권한다면, 어떤 재료를 골라야 할까요?"
+  },
+  {
+   "to": "implant-vs-bridge",
+   "q": "살리지 못하고 뽑아야 한다면 무엇으로 채울까요?"
+  }
+ ],
+ "dental-crown-types": [
+  {
+   "to": "dental-crown-price-comparison",
+   "q": "같은 재료로 씌우는데 치과마다 크라운 값은 왜 다를까요?"
+  },
+  {
+   "to": "zirconia-crown",
+   "q": "지르코니아가 맞은편 치아를 덜 닳게 하려면 무엇을 확인할까요?"
+  }
+ ],
+ "dental-crown-price-comparison": [
+  {
+   "to": "zirconia-crown",
+   "q": "값을 더 주고 지르코니아로 하면 오래 쓸 수 있을까요?"
+  },
+  {
+   "to": "implant-vs-bridge",
+   "q": "씌우기 어려워 뽑아야 한다면 비용은 어떻게 달라질까요?"
+  }
+ ],
+ "zirconia-crown": [
+  {
+   "to": "all-ceramic",
+   "q": "앞니라면 지르코니아보다 올세라믹이 더 자연스러울까요?"
+  },
+  {
+   "to": "dental-crown-price-comparison",
+   "q": "내가 갈 치과의 크라운 값을 미리 알아볼 수 있을까요?"
+  }
+ ],
+ "all-ceramic": [
+  {
+   "to": "front-tooth-implant",
+   "q": "앞니를 씌우는 게 아니라 새로 심어야 한다면 무엇이 달라질까요?"
+  },
+  {
+   "to": "pfm-crown",
+   "q": "안쪽에 금속이 든 크라운은 왜 아직 쓸까요?"
+  }
+ ],
+ "pfm-crown": [
+  {
+   "to": "zirconia-crown",
+   "q": "금속 없는 지르코니아는 무엇이 낫고 무엇을 감수할까요?"
+  },
+  {
+   "to": "dental-crown-price-comparison",
+   "q": "PFM과 다른 재료는 금액이 얼마나 벌어질까요?"
+  }
+ ],
+ "dental-prosthetic": [
+  {
+   "to": "implant-vs-bridge",
+   "q": "한 개만 빠졌다면 임플란트와 브릿지 중 어느 쪽이 오래 갈까요?"
+  },
+  {
+   "to": "tooth-count",
+   "q": "사랑니가 없는 것도 치아가 빠진 것으로 봐야 할까요?"
+  }
+ ],
+ "implant-vs-bridge": [
+  {
+   "to": "implant-1unit-price-guide",
+   "q": "임플란트로 마음이 기울었다면, 총액을 바꾸는 항목은 무엇일까요?"
+  },
+  {
+   "to": "implant-lifespan",
+   "q": "임플란트를 심고 20년이 지나면 얼마나 남아 있을까요?"
+  }
+ ],
+ "implant-1unit-price-guide": [
+  {
+   "to": "implant-graft-price",
+   "q": "같은 뼈이식인데 추가 비용은 왜 사람마다 다를까요?"
+  },
+  {
+   "to": "implant-insurance",
+   "q": "만 65세가 넘어도 임플란트 보험이 안 되는 경우는 언제일까요?"
+  }
+ ],
+ "implant-graft-price": [
+  {
+   "to": "implant-bone-graft-process",
+   "q": "임플란트를 심을 때 뼈이식은 어떤 경우에 필요할까요?"
+  },
+  {
+   "to": "implant-insurance",
+   "q": "보험 임플란트는 심은 뒤 관리까지 보험이 될까요?"
+  }
+ ],
+ "implant-insurance": [
+  {
+   "to": "dental-prosthetic",
+   "q": "임플란트 보험이 안 된다면 틀니나 브릿지는 어떨까요?"
+  },
+  {
+   "to": "edentulous-implant",
+   "q": "치아가 하나도 없다면 임플란트를 몇 개나 심어야 할까요?"
+  }
+ ],
+ "implant-29man-truth": [
+  {
+   "to": "implant-1unit-price-guide",
+   "q": "크라운까지 포함하면 서울에서 임플란트 1개는 보통 얼마일까요?"
+  },
+  {
+   "to": "implant-types",
+   "q": "국산이냐 수입이냐에 따라 임플란트 결과도 다를까요?"
+  }
+ ],
+ "osstem-implant-price": [
+  {
+   "to": "implant-types",
+   "q": "브랜드가 다르면 임플란트 구조도 많이 다를까요?"
+  },
+  {
+   "to": "implant-graft-price",
+   "q": "견적서에 적힌 GBR과 차단막은 어떤 비용일까요?"
+  }
+ ],
+ "implant-types": [
+  {
+   "to": "implant-lifespan",
+   "q": "임플란트 종류 말고 수명에 영향을 주는 것은 무엇일까요?"
+  },
+  {
+   "to": "osstem-implant-price",
+   "q": "많이 들어 본 오스템인데, 치과마다 견적은 왜 다를까요?"
+  }
+ ],
+ "gangnam-station-implant-checklist": [
+  {
+   "to": "implant-ct",
+   "q": "파노라마를 찍었는데 CT까지 권하는 이유는 무엇일까요?"
+  },
+  {
+   "to": "implant-29man-truth",
+   "q": "광고 금액과 견적이 다르면 무엇이 빠진 걸까요?"
+  }
+ ],
+ "sunday-dental-clinic": [
+  {
+   "to": "implant-pain",
+   "q": "임플란트 수술 뒤 휴일에 아프면 기다려도 될까요?"
+  },
+  {
+   "to": "gangnam-station-implant-checklist",
+   "q": "임플란트를 맡길 치과라면 첫 상담에서 무엇을 물을까요?"
+  }
+ ],
+ "tooth-count": [
+  {
+   "to": "dental-prosthetic",
+   "q": "빠진 치아를 채우려면 세 방법 중 무엇부터 봐야 할까요?"
+  },
+  {
+   "to": "orthodontics",
+   "q": "개수는 맞는데 앞니만 삐뚤다면 그 부분만 교정해도 될까요?"
+  }
+ ],
+ "implant-ct": [
+  {
+   "to": "implant-bone-graft-process",
+   "q": "CT에서 뼈가 부족하다고 나오면, 뼈부터 만든 뒤에 심을까요?"
+  },
+  {
+   "to": "molar-implant",
+   "q": "위 어금니 뼈가 낮다면 짧은 임플란트로도 될까요?"
+  }
+ ],
+ "immediate-implant": [
+  {
+   "to": "implant-treatment-duration",
+   "q": "뼈와 붙는 몇 달 동안 치과에는 얼마나 자주 갈까요?"
+  },
+  {
+   "to": "implant-temporary-tooth-cost",
+   "q": "심은 뒤 빈자리는 어떻게 가리고 다닐까요?"
+  }
+ ],
+ "front-tooth-implant": [
+  {
+   "to": "implant-temporary-tooth-cost",
+   "q": "앞니 임시치아는 잘 때 빼 두는 편이 나을까요?"
+  },
+  {
+   "to": "immediate-implant",
+   "q": "염증 때문에 앞니를 뽑아도 그날 바로 심을 수 있을까요?"
+  }
+ ],
+ "molar-implant": [
+  {
+   "to": "implant-bone-graft-process",
+   "q": "상악동거상술은 어디를 열어 뼈 높이를 만드는 수술일까요?"
+  },
+  {
+   "to": "implant-1unit-price-guide",
+   "q": "치과의원과 치과병원은 1개 금액이 얼마나 다를까요?"
+  }
+ ],
+ "edentulous-implant": [
+  {
+   "to": "implant-insurance",
+   "q": "임플란트 보험 등록은 심기 전에 할까요, 심은 뒤에 해도 될까요?"
+  },
+  {
+   "to": "implant-graft-price",
+   "q": "뼈이식 비용은 무엇 때문에 사람마다 달라질까요?"
+  }
+ ],
+ "implant-treatment-duration": [
+  {
+   "to": "implant-secondary-surgery",
+   "q": "임플란트를 심을 때 잇몸으로 덮어 두는 것은 어떤 경우일까요?"
+  },
+  {
+   "to": "implant-pain",
+   "q": "몇 달 걸리는 치료에서 가장 아픈 날은 언제일까요?"
+  }
+ ],
+ "implant-temporary-tooth-cost": [
+  {
+   "to": "implant-secondary-surgery",
+   "q": "잇몸을 다시 여는 2차 수술, 심을 때만큼 큰 수술일까요?"
+  },
+  {
+   "to": "implant-eating",
+   "q": "최종 보철을 끼운 뒤에는 아무거나 씹어도 될까요?"
+  }
+ ],
+ "implant-secondary-surgery": [
+  {
+   "to": "implant-oral-care",
+   "q": "새 치아가 올라가면 양치는 전처럼 하면 될까요?"
+  },
+  {
+   "to": "implant-pain",
+   "q": "마취가 풀리면 욱신거린다는데, 진통제는 아플 때 먹으면 될까요?"
+  }
+ ],
+ "implant-bone-graft-process": [
+  {
+   "to": "implant-graft-oral-care",
+   "q": "뼈이식한 날 밤에도 양치를 해도 될까요?"
+  },
+  {
+   "to": "implant-failure",
+   "q": "임플란트가 뼈와 붙는 동안 어떤 변화를 살펴봐야 할까요?"
+  }
+ ],
+ "implant-pain": [
+  {
+   "to": "implant-side-effects",
+   "q": "통증이 없어도 살펴봐야 할 증상은 무엇일까요?"
+  },
+  {
+   "to": "implant-eating",
+   "q": "마취가 풀린 뒤 첫 끼는 무엇이 편할까요?"
+  }
+ ],
+ "implant-eating": [
+  {
+   "to": "implant-alcohol",
+   "q": "일주일이 지나 밥이 편해지면 술 한 잔도 괜찮을까요?"
+  },
+  {
+   "to": "implant-suture-removal",
+   "q": "실밥을 빼는 날에는 얼마나 아플까요?"
+  }
+ ],
+ "implant-alcohol": [
+  {
+   "to": "implant-exercise",
+   "q": "술을 쉬는 동안 운동은 해도 될까요?"
+  },
+  {
+   "to": "smoking-implant",
+   "q": "담배도 일주일만 참으면 될까요?"
+  }
+ ],
+ "implant-exercise": [
+  {
+   "to": "implant-suture-removal",
+   "q": "녹는 실로 꿰맸다면 확인받으러 가지 않아도 될까요?"
+  },
+  {
+   "to": "implant-pain",
+   "q": "운동을 쉬는 동안 통증과 부기는 언제 가장 심할까요?"
+  }
+ ],
+ "implant-suture-removal": [
+  {
+   "to": "implant-oral-care",
+   "q": "전동칫솔은 언제부터 다시 써도 될까요?"
+  },
+  {
+   "to": "implant-graft-oral-care",
+   "q": "뼈이식까지 했다면 실밥을 뺀 첫날부터 평소처럼 닦아도 될까요?"
+  }
+ ],
+ "implant-graft-oral-care": [
+  {
+   "to": "implant-suture-removal",
+   "q": "실밥이 먼저 풀렸다면 바로 치과에 가야 할까요?"
+  },
+  {
+   "to": "implant-floss",
+   "q": "보철을 올린 뒤 치실과 치간칫솔은 어떻게 나눠 쓸까요?"
+  }
+ ],
+ "implant-oral-care": [
+  {
+   "to": "implant-floss",
+   "q": "임플란트에 치실이 걸려 빠지지 않으면 어떻게 할까요?"
+  },
+  {
+   "to": "implant-checkup",
+   "q": "3~6개월마다 받는 검진, 비용은 보험이 될까요?"
+  }
+ ],
+ "implant-floss": [
+  {
+   "to": "implant-checkup",
+   "q": "치실에 피가 묻어 검진에 가면 무엇을 확인할까요?"
+  },
+  {
+   "to": "implant-lifespan",
+   "q": "치실까지 챙기며 쓰는 임플란트, 몇 년쯤 쓸 수 있을까요?"
+  }
+ ],
+ "implant-checkup": [
+  {
+   "to": "implant-lifespan",
+   "q": "심고 20년이 지난 임플란트는 100개 중 몇 개나 남아 있을까요?"
+  },
+  {
+   "to": "implant-side-effects",
+   "q": "아프지 않은 임플란트 주위염, 무엇으로 알아차릴까요?"
+  }
+ ],
+ "implant-lifespan": [
+  {
+   "to": "implant-failure",
+   "q": "오래 쓰지 못한 임플란트는 언제, 무엇 때문에 실패했을까요?"
+  },
+  {
+   "to": "implant-checkup",
+   "q": "3~6개월이라는 검진 간격, 누가 더 짧게 잡아야 할까요?"
+  }
+ ],
+ "implant-failure": [
+  {
+   "to": "smoking-implant",
+   "q": "수술 전후로 담배를 끊으면 실패율이 달라질까요?"
+  },
+  {
+   "to": "diabetes-implant",
+   "q": "당화혈색소가 얼마면 임플란트를 심을 수 있을까요?"
+  }
+ ],
+ "implant-side-effects": [
+  {
+   "to": "implant-failure",
+   "q": "임플란트를 빼게 되면 그 자리에 다시 심을 수 있을까요?"
+  },
+  {
+   "to": "implant-mri",
+   "q": "임플란트가 있는데 MRI를 찍어도 괜찮을까요?"
+  }
+ ],
+ "diabetes-implant": [
+  {
+   "to": "implant-eating",
+   "q": "수술 당일부터 일주일까지, 무엇을 먹으면 될까요?"
+  },
+  {
+   "to": "implant-failure",
+   "q": "혈당 말고 임플란트 실패 위험을 높이는 것은 무엇일까요?"
+  }
+ ],
+ "smoking-implant": [
+  {
+   "to": "implant-checkup",
+   "q": "계속 피우고 있다면 검진을 더 자주 받아야 할까요?"
+  },
+  {
+   "to": "implant-alcohol",
+   "q": "일주일이 지나면 술은 바로 마셔도 될까요?"
+  }
+ ],
+ "implant-mri": [
+  {
+   "to": "implant-types",
+   "q": "기록이 없는 임플란트, 방사선 사진으로 종류를 알 수 있을까요?"
+  },
+  {
+   "to": "dental-crown-types",
+   "q": "어떤 크라운에 금속이 들어 있을까요?"
+  }
+ ],
+ "orthodontics": [
+  {
+   "to": "orthodontics-duration",
+   "q": "상담에서 들은 교정 기간, 무엇 때문에 늘어날까요?"
+  },
+  {
+   "to": "gangnam-orthodontics",
+   "q": "견적을 받을 치과, 교정과 전문의인지 어떻게 확인할까요?"
+  }
+ ],
+ "orthodontics-duration": [
+  {
+   "to": "gangnam-orthodontics",
+   "q": "교정 중에 이사하면 치과와 비용은 어떻게 정리할까요?"
+  },
+  {
+   "to": "ceramic-braces",
+   "q": "20개월 가까이 붙인다면, 세라믹 장치는 얼마나 덜 보일까요?"
+  }
+ ],
+ "ceramic-braces": [
+  {
+   "to": "orthodontics",
+   "q": "겉에서 보이지 않는 교정 방식은 없을까요?"
+  },
+  {
+   "to": "tooth-whitening",
+   "q": "교정 전에 미백을 먼저 해 두어도 될까요?"
+  }
+ ],
+ "gangnam-orthodontics": [
+  {
+   "to": "orthodontics",
+   "q": "이를 뽑는지에 따라 맞는 교정 방식도 달라질까요?"
+  },
+  {
+   "to": "sunday-dental-clinic",
+   "q": "다니는 치과가 쉬는 일요일, 문 연 곳은 어떻게 찾을까요?"
+  }
+ ],
+ "dental-scaler": [
+  {
+   "to": "tooth-whitening",
+   "q": "치아 색도 밝히고 싶다면 치과 미백과 홈미백 중 무엇이 나을까요?"
+  },
+  {
+   "to": "tooth-nerve",
+   "q": "가만히 있어도 욱신거리는 치아, 신경치료까지 해야 할까요?"
+  }
+ ],
+ "tooth-whitening": [
+  {
+   "to": "all-ceramic",
+   "q": "새로 만드는 앞니 크라운, 옆 치아 색에 어떻게 맞출까요?"
+  },
+  {
+   "to": "tooth-whitening-agent",
+   "q": "시중 미백제를 처음 쓴다면 어떤 농도부터 시작할까요?"
+  }
+ ],
+ "tooth-whitening-agent": [
+  {
+   "to": "tooth-whitening",
+   "q": "제품으로 부족했다면 치과 미백은 무엇이 다를까요?"
+  },
+  {
+   "to": "dental-scaler",
+   "q": "누런 것이 치석이라면 스케일링은 보험이 될까요?"
+  }
+ ]
+}
