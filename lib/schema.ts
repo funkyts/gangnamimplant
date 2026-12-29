@@ -160,7 +160,7 @@ export function getMedicalWebPageSchema(post: Post, slug: string) {
             '@type': 'ImageObject',
             url: absoluteUrl(post.featuredImage),
             width: 1200,
-            height: 900,
+            height: 675,
         },
         audience: {
             '@type': 'MedicalAudience',
@@ -187,7 +187,7 @@ export function getArticleSchema(post: Post, slug: string) {
                 '@type': 'ImageObject',
                 url: absoluteUrl(post.featuredImage),
                 width: 1200,
-                height: 900,
+                height: 675,
             },
         ],
         ...(post.publishedAt && { datePublished: post.publishedAt }),

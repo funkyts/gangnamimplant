@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
                 {
                     url: ogImage,
                     width: 1200,
-                    height: 900,
+                    height: 675,
                     alt: post.featuredImageAlt || post.title,
                 },
             ],
@@ -154,16 +154,21 @@ export default function BlogPost({ params }: PageProps) {
                         </header>
 
                         {post.featuredImage && (
-                            <div className="relative w-full h-64 sm:h-96 mb-8 rounded-lg overflow-hidden">
-                                <Image
-                                    src={post.featuredImage}
-                                    alt={post.featuredImageAlt || post.title}
-                                    fill
-                                    className="object-cover"
-                                    priority
-                                    sizes="(max-width: 1024px) 100vw, 66vw"
-                                />
-                            </div>
+                            <figure className="mb-8">
+                                <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-gray-100">
+                                    <Image
+                                        src={post.featuredImage}
+                                        alt={post.featuredImageAlt || post.title}
+                                        fill
+                                        className="object-cover"
+                                        priority
+                                        sizes="(max-width: 1024px) 100vw, 66vw"
+                                    />
+                                </div>
+                                <figcaption className="mt-2 text-xs text-gray-500">
+                                    이해를 돕기 위해 AI로 만든 이미지입니다.
+                                </figcaption>
+                            </figure>
                         )}
 
                         <TableOfContents headings={headings} variant="mobile" />
