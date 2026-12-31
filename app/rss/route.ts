@@ -1,9 +1,10 @@
 
 import { getSortedPosts } from '@/lib/posts';
+import { SITE } from '@/lib/site-config';
 
 export async function GET() {
     const allPosts = getSortedPosts();
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://gangnamimplant.com';
+    const siteUrl = SITE.url;
 
     const xml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
@@ -19,8 +20,8 @@ export async function GET() {
         <item>
             <title><![CDATA[${post.title}]]></title>
             <description><![CDATA[${post.description}]]></description>
-            <link>${siteUrl}/blog/${post.slug}</link>
-            <guid isPermaLink="true">${siteUrl}/blog/${post.slug}</guid>
+            <link>${siteUrl}/blog/${post.slug}/</link>
+            <guid isPermaLink="true">${siteUrl}/blog/${post.slug}/</guid>
             <category><![CDATA[${post.category}]]></category>
             <pubDate>${new Date(post.publishedAt).toUTCString()}</pubDate>
         </item>`;
