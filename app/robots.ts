@@ -1,9 +1,11 @@
+import { SITE } from '@/lib/site-config';
+
 export default function robots() {
     return {
         rules: {
             userAgent: '*',
             allow: '/',
         },
-        sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://gangnamimplant.com'}/sitemap.xml`,
+        sitemap: `${SITE.url}/sitemap.xml`,
     };
 }
